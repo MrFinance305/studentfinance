@@ -32,6 +32,6 @@ document.getElementById('loan-button').addEventListener('click',()=>{
   out.textContent='Based on the '+plan.name+' threshold of '+money(plan.threshold)+' a year, your estimated repayment is £0. Your salary is not above the threshold.';
   return;
  }
- out.textContent='Estimated '+plan.name+' repayment: '+money(monthlyRepayment)+' per month (about '+money(yearlyRepayment)+' per year). This is  '+(plan.rate*100)+'% of the part of your salary above '+money(plan.threshold)+' a year.';
+ out.textContent='Estimated '+plan.name+' repayment: '+money(monthlyRepayment)+' per month (about '+money(yearlyRepayment)+' per year). This is '+(plan.rate*100)+'% of the part of your salary above '+money(plan.threshold)+' a year.';
 });
 document.getElementById('year').textContent=new Date().getFullYear();
