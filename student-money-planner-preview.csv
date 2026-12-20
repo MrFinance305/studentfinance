@@ -1,0 +1,38 @@
+StudentFinance Student Money Planner
+Monthly budget
+Category,Planned (£),Actual (£),Difference (£)
+Income,,,=B4-C4
+Wages,,,=B5-C5
+Student finance,,,=B6-C6
+Other income,,,=B7-C7
+TOTAL INCOME,=SUM(B4:B7),=SUM(C4:C7),=B8-C8
+Rent and bills,,,=B9-C9
+Food and groceries,,,=B10-C10
+Transport,,,=B11-C11
+Phone and subscriptions,,,=B12-C12
+Study costs,,,=B13-C13
+Social and personal,,,=B14-C14
+Other spending,,,=B15-C15
+TOTAL SPENDING,=SUM(B9:B15),=SUM(C9:C15),=B16-C16
+MONEY LEFT,=B8-B16,=C8-C16,=B17-C17
+
+Savings goals
+Goal,Target (£),Saved so far (£),Still needed (£),Target date
+Emergency fund,,,=B21-C21,
+Holiday,,,=B22-C22,
+Laptop or technology,,,=B23-C23,
+Other,,,=B24-C24,
+
+Subscriptions and regular payments
+Payment,Monthly cost (£),Renewal date,Cancel or review?
+,,, 
+,,, 
+,,, 
+,,, 
+
+How to use
+1. Enter your planned amounts in column B and what you actually spent or received in column C.
+2. The difference column calculates planned minus actual.
+3. Add your savings targets and the amount already saved.
+4. Update the sheet each month. Duplicate the file before starting a new month.
+5. These are planning calculations, not financial advice. Check formulas after editing or adding rows.
